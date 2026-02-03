@@ -1,0 +1,7 @@
+{
+  "normal_max": 60,
+  "warning_max": 75,
+  "high_max": 90,
+  "critical_max": 90,
+  "rate_of_change_critical": 10
+}
